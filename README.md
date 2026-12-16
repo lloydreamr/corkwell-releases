@@ -8,7 +8,7 @@
 Pin notes, pictures and lists. Tie them together with string. Keep your dreams, plans and ideas where you can see them, all year.</p>
 
 <p align="center">
-  <a href="https://github.com/lloydreamr/corkwell-releases/releases/latest"><b>⬇ Download for Windows</b></a>
+  <a href="https://github.com/lloydreamr/corkwell-releases/releases/latest/download/Corkwell-Setup.exe"><b>⬇ Download for Windows</b></a>
   &nbsp;·&nbsp; Windows 10 and 11 (Mac not yet) &nbsp;·&nbsp; Free &nbsp;·&nbsp; Updates itself
 </p>
 
