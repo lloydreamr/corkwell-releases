@@ -27,6 +27,8 @@ Out of sight is out of mind. Corkwell keeps the things that matter on a board yo
 
 ## It stays where you can see it
 
+<img src="images/stays-in-view.jpg" alt="Two ways Corkwell stays in view: a small Today board floating over an essay window, and a whole dream board as the wallpaper behind a browser window" width="100%">
+
 - **Open with Windows,** so your board is there each morning (Settings in the ⋯ menu).
 - **Wallpaper mode** (Settings in the ⋯ menu): the board sits behind your windows like a real cork board on the wall.
 - **Keep on top** (the pin at the top right): a small board that floats over your work, for today's few things.
