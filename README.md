@@ -42,14 +42,14 @@ These are example boards. Study, Plan a trip and Plot a story are also ready-mad
 <img src="images/stays-in-view.jpg" alt="Two ways Corkwell stays in view: a small Today board floating over an essay window, and a whole dream board as the wallpaper behind a browser window" width="100%">
 
 - **Open with Windows** (a switch in Settings › General), so your board is there each morning. Settings is in the button at the bottom left; it says **Sign in** until you have an account.
-- **Wallpaper mode** (Settings › Display): the board sits behind your windows like a real cork board on the wall. Ctrl+Alt+B brings it forward, and **Wallpaper off** at the top ends it.
-- **Keep on top** (the pin at the top right): make the window smaller with the button next to the pin, then pin it, and a small board floats over your work.
+- **Wallpaper** (the button at the top right): the board sits behind your windows like a real cork board on the wall. Click a note or press Ctrl+Alt+B to use it.
+- **On top** (the same button): make the window small, choose On top, and a small board floats over your work.
 
 ## What you can do
 
 - **Notes, lists and photos.** Double-click to write. Drag photos in from your browser or folders, or search free photos right inside Corkwell.
 - **String.** Pull a string from any pin to tie two things together, even on another board: hold it at the edge and the next board slides in.
-- **Backdrops.** Cork, linen, sand, wood, felt, chalkboard, dotted paper, any colour, or any photo you like. Or see-through, so your notes float on your desktop.
+- **Backdrops.** Cork, linen, sand, wood, felt, chalkboard, dotted paper, any colour, or any photo you like. Or switch on **Notes only**, and your notes float over your desktop or your other apps.
 - **Stickers and cut-outs.** Over 250 stickers to pin, and any photo can become a sticker with a white edge: right-click it and choose Cut out the subject. It all happens on your PC.
 - **Reminders and countdowns.** A gentle pop-up at the time you choose (while Corkwell is running; closing the window keeps it waiting in the tray), and a quiet count of days to go.
 - **Search that helps you remember.** Browse by colour, pin, photo or #tag before you even type, or press Ctrl+F to search every board.
@@ -70,6 +70,7 @@ Corkwell checks for updates quietly and fetches them by itself. When a new versi
 ## Good to know
 
 - Your boards and photos are saved on your PC, in `%APPDATA%\Corkwell\data`. Settings › About › Your boards › **Open folder** takes you there.
+- Installing an older Corkwell over a newer one by hand signs you out, and your shared boards need their links again. Your boards stay.
 - To uninstall, first stop sharing any boards you share (while you're online, so it can finish), then open Windows Settings › Apps, find Corkwell and choose Uninstall. Your boards stay in their folder, so they're there if you install Corkwell again. To remove them too, delete that folder.
 - Found a bug or have an idea? [Open an issue](https://github.com/lloydreamr/corkwell-releases/issues) (it needs a free GitHub account). **Send feedback** in Settings › About goes to the same place. Issues are public, so leave out personal details.
 
