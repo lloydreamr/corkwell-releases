@@ -5,19 +5,9 @@
 <p align="center">
   <a href="https://github.com/lloydreamr/corkwell-releases/releases/latest/download/Corkwell-Setup.exe"><img src="images/download.png" alt="Download Corkwell for Windows. Free, Windows 10 and 11, 64-bit" width="360"></a>
 </p>
-<p align="center"><sub>Free · No account · No admin rights · About 140 MB · No Mac yet<br>
-Corkwell is new and not code-signed yet, so Windows shows a blue box: click <b>More info</b>, then <b>Run anyway</b>. <a href="#install">Install steps</a></sub></p>
-
-<p align="center">
-  <img src="images/string.gif" alt="Pulling a string from a note's pin to a photo and to another note, tying them together" width="80%">
-</p>
-<p align="center"><b>Literally.</b> Pull a string from any pin and tie two ideas together, even across boards.</p>
-
-## The exam's in your head. The notes are in three apps. The plan is in 12 tabs.
-
-Then it's Thursday night and you think: *wait, that's due Friday?*
-
-Corkwell puts it all on one warm cork board that stays on your desktop, where you see it every day. The countdown counts itself. The string shows how it all fits. And the more you pin, the more it feels like yours.
+<p align="center"><b>Your whole semester on one board you actually see.</b></p>
+<p align="center"><sub>No account · No admin rights · About 140 MB · Windows only, for now<br>
+Corkwell is in testing and not code-signed yet, so Windows shows a blue box: click <b>More info</b>, then <b>Run anyway</b>. <a href="#install">Install steps</a></sub></p>
 
 ## Start with one note. Go as deep as your mind does.
 
@@ -26,13 +16,26 @@ Corkwell puts it all on one warm cork board that stays on your desktop, where yo
 </p>
 <p align="center"><sub>A Today list, then a subject, then your whole year.</sub></p>
 
+
+## The exam's in your head. The notes are in three apps. The plan is in 12 tabs.
+
+Then it's Thursday night and you think: *wait, that's due Friday?*
+
+You're not bad at this. It's just out of sight.
+
+Corkwell puts it all on one warm cork board that stays on your desktop, where you see it every day. The countdown counts itself. The string shows how it all fits. And the more you pin, the more it feels like yours.
+
+Writing a book instead? Same board: faces, scenes, and red string between the clues.
+
 ## It lives on your desktop, not in a tab
 
-<img src="images/desktop.webp" alt="A Windows desktop where the wallpaper is a whole Corkwell board full of photos and string. An essay window sits on top of it, and next to it a small Today board floats on top, with a checklist, a coffee photo and a Drink water note." width="100%">
+<img src="images/desktop.webp" alt="Mockup of a Windows desktop where the wallpaper is a whole Corkwell board full of photos and string. An essay window sits on top of it, and next to it a small Today board floats on top, with a checklist, a coffee photo and a Drink water note." width="100%">
+
+<p align="center"><sub>Mockup made from real Corkwell screens.</sub></p>
 
 - **Wallpaper.** Your board sits behind your windows, like a real cork board on the wall. Press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>B</kbd> to reach it.
 - **On top.** Make the window small and choose On top: a little board floats over your essay.
-- **Open with Windows.** Your board is there every morning, before you open anything else.
+- **Open with Windows.** Turn it on in Settings, and your board is there every morning, before you open anything else.
 
 ## Pick your board
 
@@ -48,7 +51,14 @@ When you first open Corkwell, a small card offers ready-made starters: study, st
 <p align="center">
   <img src="images/manifest.jpg" alt="A rich Corkwell board called My year: seven themes (Home, Travel, Body, Money, Craft, People, Mind), each a title with its own photos, most tied with coloured string to a centre note, plus a habit tracker, a countdown, a book quote and a Now reading card" width="100%">
 </p>
-<p align="center"><b>Your whole year.</b> Seven themes, dozens of pins, one glance. Start from the vision board starter.<br><sub>The <i>Now reading</i> card comes from Shelfwell, our bookshelf app, which isn't out yet.</sub></p>
+<p align="center"><b>Your whole year.</b> Seven themes, dozens of pins, one glance. Start from the vision board starter.</p>
+
+## Tie it all together. Literally.
+
+<p align="center">
+  <img src="images/string.gif" alt="Pulling a string from a note's pin to a photo and to another note, tying them together" width="70%">
+</p>
+<p align="center"><sub>Pull a string from any pin. Hold it at the edge of the board and the next board slides in, so one idea can tie to another board.</sub></p>
 
 ## Turn any photo into a sticker
 
@@ -62,10 +72,10 @@ When you first open Corkwell, a small card offers ready-made starters: study, st
 | | **Corkwell** | A notes app | A board in your browser | A real cork board |
 |---|---|---|---|---|
 | Always in view | ✅ Wallpaper or on top | ➖ Hidden behind windows | ➖ Lost in a tab | ✅ On the wall |
-| Tie ideas together with string | ✅ From any pin | ❌ | ➖ Lines or arrows | ✅ Tangles easily |
+| Tie ideas together with string | ✅ From any pin | ❌ | ➖ Lines or arrows | ➖ Tangles easily |
 | Photos, stickers, cozy backdrops | ✅ Free photo search built in | ➖ | ✅ | ➖ Print them first |
 | Reminders and countdowns | ✅ | ✅ | ➖ Some | ❌ |
-| Works with no internet | ✅ | ✅ Most | ➖ Mostly not | ✅ |
+| Your boards work with no internet | ✅ | ✅ Most | ➖ Mostly not | ✅ |
 | Needs an account | No | Often | Often | No |
 | Price | Free | Varies | Often a free plan, then monthly | Cork, pins, printer ink |
 
