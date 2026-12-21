@@ -1,57 +1,61 @@
 <p align="center">
-  <img src="images/hero.webp" alt="Corkwell. Connect the dots. Literally. A cozy cork board that lives on your Windows desktop, for study, stories and big plans. On the cork: a microscope photo of leaf cells, a story character called Mara, a photo of Kyoto in spring, a Bio exam note with 5 days to go, a checklist and a coffee photo, all tied together with coloured string. Free, no account, works offline, Windows 10 and 11." width="100%">
+  <img src="images/hero.webp" alt="Corkwell. Connect the dots. Literally. Pin your notes, photos and deadlines to a cozy cork board on your Windows desktop, then tie them together with string. On the cork: a microscope photo of leaf cells tied to a Bio exam note with 5 days to go, tied to a study checklist; a story character called Mara tied to a photo for Act II in Kyoto; a coffee photo. Free, no account, works offline, Windows 10 and 11." width="100%">
 </p>
 
 <p align="center">
   <a href="https://github.com/lloydreamr/corkwell-releases/releases/latest/download/Corkwell-Setup.exe"><img src="images/download.png" alt="Download Corkwell for Windows. Free, Windows 10 and 11, 64-bit" width="360"></a>
 </p>
-<p align="center"><sub>No account. No admin rights. It opens on a ready-made board, so you can play first.<br>
-New and still in testing, so Windows will ask if you trust it. <a href="#install">Here's the 10-second fix.</a></sub></p>
+<p align="center"><sub>Free · No account · No admin rights · About 140 MB · No Mac yet<br>
+Corkwell is new and not code-signed yet, so Windows shows a blue box: click <b>More info</b>, then <b>Run anyway</b>. <a href="#install">Install steps</a></sub></p>
 
-<br>
+<p align="center">
+  <img src="images/string.gif" alt="Pulling a string from a note's pin to a photo and to another note, tying them together" width="80%">
+</p>
+<p align="center"><b>Literally.</b> Pull a string from any pin and tie two ideas together, even across boards.</p>
 
-## Your ideas are scattered. Pin them where you'll see them.
+## The exam's in your head. The notes are in three apps. The plan is in 12 tabs.
 
-Notes in one app, photos on your phone, the deadline in your head, the big plan in 12 browser tabs. Out of sight is out of mind.
+Then it's Thursday night and you think: *wait, that's due Friday?*
 
-Corkwell puts it all on one warm cork board on your desktop. Pin it, tie it together with string, and see the whole picture at a glance.
+Corkwell puts it all on one warm cork board that stays on your desktop, where you see it every day. The countdown counts itself. The string shows how it all fits. And the more you pin, the more it feels like yours.
+
+## Start with one note. Go as deep as your mind does.
 
 <p align="center">
   <img src="images/grow.webp" alt="Three boards one after another: a Today board with a short checklist and a coffee photo, then a Biology study board with flip cards and an exam countdown, then a huge My year board that zooms out to show seven themes full of photos, all tied with coloured string" width="100%">
 </p>
-<p align="center"><sub>Start with one note. Go as deep as your mind does.</sub></p>
+<p align="center"><sub>A Today list, then a subject, then your whole year.</sub></p>
+
+## It lives on your desktop, not in a tab
+
+<img src="images/desktop.webp" alt="A Windows desktop where the wallpaper is a whole Corkwell board full of photos and string. An essay window sits on top of it, and next to it a small Today board floats on top, with a checklist, a coffee photo and a Drink water note." width="100%">
+
+- **Wallpaper.** Your board sits behind your windows, like a real cork board on the wall. Press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>B</kbd> to reach it.
+- **On top.** Make the window small and choose On top: a little board floats over your essay.
+- **Open with Windows.** Your board is there every morning, before you open anything else.
 
 ## Pick your board
 
-Every board below is a starter inside Corkwell, or takes a minute to make. When you first open it, a small card lets you choose one.
+When you first open Corkwell, a small card offers ready-made starters: study, story, trip, vision board and a to-do wall. Or start with empty cork.
 
 | | |
 |---|---|
 | <img src="images/study.jpg" alt="A study board on dotted paper: columns To learn, Getting it, Know it, with flip cards, a microscope photo, an exam-week checklist and an exam countdown"> | <img src="images/novel.jpg" alt="A novel plot board on navy felt: three acts, character photos, the lighthouse, a brass key, scene notes and red string between the clues"> |
-| **Study.** Flip cards move from *To learn* to *Know it*. The exam counts itself down. | **Plot a story.** Acts, scenes and faces, with red string between the clues. |
+| **Study.** Flip cards move from *To learn* to *Know it*. The exam counts itself down. | **Plot a story.** Acts, scenes and faces. Pull a string from Mara to every scene she's in, even on another board. |
 | <img src="images/trip.jpg" alt="A trip board for Lisbon on a sand backdrop: photos of a yellow tram, blue tiles, pastries and Sintra, a day plan, a packing list and a budget that adds itself up"> | <img src="images/mood.jpg" alt="A moodboard on a plaster wall backdrop: handmade ceramics, window light, a terracotta hallway, linen, dried flowers, a plant cut out into a sticker, and palette notes"> |
-| **Plan a trip.** Day plan, packing list, countdown. Write prices on a note and it adds them up. | **Moodboard.** Any backdrop, even your own photo. Turn any picture into a sticker. |
+| **Plan a trip.** Day plan, packing list, countdown. Write prices on a note and it adds them up. | **Moodboard.** Start from empty cork. Any backdrop, even your own photo, and any picture can become a sticker. |
 
 <p align="center">
   <img src="images/manifest.jpg" alt="A rich Corkwell board called My year: seven themes (Home, Travel, Body, Money, Craft, People, Mind), each a title with its own photos, most tied with coloured string to a centre note, plus a habit tracker, a countdown, a book quote and a Now reading card" width="100%">
 </p>
-<p align="center"><b>Your whole year.</b> Seven themes, dozens of pins, one glance. Start from the <i>Vision board</i> starter.</p>
+<p align="center"><b>Your whole year.</b> Seven themes, dozens of pins, one glance. Start from the vision board starter.<br><sub>The <i>Now reading</i> card comes from Shelfwell, our bookshelf app, which isn't out yet.</sub></p>
 
-## It lives on your desktop, not in a tab
-
-<img src="images/stays-in-view.jpg" alt="Two ways Corkwell stays in view: a small Today board floating over an essay window, and a whole dream board as the wallpaper behind a browser window" width="100%">
-
-- **Wallpaper.** Your board sits behind your windows, like a real cork board on the wall. Press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>B</kbd> to reach it.
-- **On top.** Shrink it and a small board floats over your essay.
-- **Open with Windows.** Your board is there every morning, before you open anything else.
-
-## Little things that feel like magic
+## Turn any photo into a sticker
 
 <p align="center">
-  <img src="images/string.gif" alt="Pulling a string from a note's pin to a photo and to another note, tying them together" width="49%">
-  <img src="images/cutout.gif" alt="Right-click a photo of a plant, choose Cut out the subject, and it becomes a sticker with a white edge" width="49%">
+  <img src="images/cutout.gif" alt="Right-click a photo of a plant, choose Cut out the subject, and it becomes a sticker with a white edge" width="70%">
 </p>
-<p align="center"><sub><b>Pull a string from any pin</b>, even to another board &nbsp;·&nbsp; <b>Cut any photo into a sticker</b>, right on your PC</sub></p>
+<p align="center"><sub>Right-click a photo, choose <b>Cut out the subject</b>. It happens on your PC, nothing is uploaded.</sub></p>
 
 ## Why a cork board, and why this one?
 
@@ -60,15 +64,17 @@ Every board below is a starter inside Corkwell, or takes a minute to make. When 
 | Always in view | ✅ Wallpaper or on top | ➖ Hidden behind windows | ➖ Lost in a tab | ✅ On the wall |
 | Tie ideas together with string | ✅ From any pin | ❌ | ➖ Lines or arrows | ✅ Tangles easily |
 | Photos, stickers, cozy backdrops | ✅ Free photo search built in | ➖ | ✅ | ➖ Print them first |
-| Reminders and countdowns | ✅ | ✅ | ➖ | ❌ |
-| Works with no internet | ✅ | ➖ | ❌ | ✅ |
-| Needs an account | No | Usually | Yes | No |
-| Price | Free | Varies | Free plan, then monthly | Cork, pins, printer ink |
+| Reminders and countdowns | ✅ | ✅ | ➖ Some | ❌ |
+| Works with no internet | ✅ | ✅ Most | ➖ Mostly not | ✅ |
+| Needs an account | No | Often | Often | No |
+| Price | Free | Varies | Often a free plan, then monthly | Cork, pins, printer ink |
+
+<sub>The columns are kinds of apps, not named products. Some apps in each kind do more.</sub>
 
 ## Our promise
 
-- **No account needed.** Your boards are saved on your own PC. Sign in only if you want to share a board.
-- **Nothing leaves your PC unless you ask.** Corkwell goes online only for things you turn on, like radio, photo search or shared boards. Anonymous usage counts stay off unless you tick them.
+- **No account needed.** Sign in only if you want to share a board.
+- **Your boards stay on your PC.** They leave it only if you share one. Corkwell goes online to check for updates and for things you use, like radio, photo search and link previews. Anonymous usage counts stay off unless you tick them.
 - **Calm, not clingy.** Extras like a focus timer, lofi radio and a little clock are in Settings › Plugins. Turn off what you don't want.
 
 <br>
