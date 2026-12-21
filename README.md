@@ -1,12 +1,13 @@
 <p align="center">
-  <img src="images/hero.webp" alt="Corkwell. Connect the dots. Literally. Pin your notes, photos and deadlines to a cozy cork board on your Windows desktop, then tie them together with string. On the cork: a microscope photo of leaf cells tied to a Bio exam note with 5 days to go, tied to a study checklist; a story character called Mara tied to a photo for Act II in Kyoto; a coffee photo. Free, no account, works offline, Windows 10 and 11." width="100%">
+  <a href="https://github.com/lloydreamr/corkwell-releases/releases/latest/download/Corkwell-Setup.exe"><img src="images/hero.webp" alt="Corkwell. Connect the dots. Literally. Pin your notes, photos and deadlines to a cozy cork board on your Windows desktop, then tie them together with string. On the cork: a microscope photo of leaf cells tied to a Bio exam note with 5 days to go, tied to a study checklist; a story character called Mara tied to a photo for Act II in Kyoto; a coffee photo. Free, no account, stays on your PC, Windows 10 and 11. Click to download." width="100%"></a>
 </p>
+
+<h3 align="center">Your whole semester on one board you actually see.</h3>
 
 <p align="center">
   <a href="https://github.com/lloydreamr/corkwell-releases/releases/latest/download/Corkwell-Setup.exe"><img src="images/download.png" alt="Download Corkwell for Windows. Free, Windows 10 and 11, 64-bit" width="360"></a>
 </p>
-<p align="center"><b>Your whole semester on one board you actually see.</b></p>
-<p align="center"><sub>No account · No admin rights · About 140 MB · Windows only, for now<br>
+<p align="center"><sub>No admin rights · Opens on an example board to play with · About 140 MB · Windows only, for now<br>
 Corkwell is in testing and not code-signed yet, so Windows shows a blue box: click <b>More info</b>, then <b>Run anyway</b>. <a href="#install">Install steps</a></sub></p>
 
 ## Start with one note. Go as deep as your mind does.
@@ -14,7 +15,9 @@ Corkwell is in testing and not code-signed yet, so Windows shows a blue box: cli
 <p align="center">
   <img src="images/grow.webp" alt="Three boards one after another: a Today board with a short checklist and a coffee photo, then a Biology study board with flip cards and an exam countdown, then a huge My year board that zooms out to show seven themes full of photos, all tied with coloured string" width="100%">
 </p>
-<p align="center"><sub>A Today list, then a subject, then your whole year.</sub></p>
+<p align="center"><sub>A Today list, then a subject, then your whole year. The two book cards come from Shelfwell, our bookshelf app, which isn't out yet.</sub></p>
+
+<p align="center">Lofi radio, a focus timer and over 250 stickers built in. Switch off what you don't use.</p>
 
 
 ## The exam's in your head. The notes are in three apps. The plan is in 12 tabs.
@@ -43,29 +46,35 @@ When you first open Corkwell, a small card offers ready-made starters: study, st
 
 | | |
 |---|---|
-| <img src="images/study.jpg" alt="A study board on dotted paper: columns To learn, Getting it, Know it, with flip cards, a microscope photo, an exam-week checklist and an exam countdown"> | <img src="images/novel.jpg" alt="A novel plot board on navy felt: three acts, character photos, the lighthouse, a brass key, scene notes and red string between the clues"> |
-| **Study.** Flip cards move from *To learn* to *Know it*. The exam counts itself down. | **Plot a story.** Acts, scenes and faces. Pull a string from Mara to every scene she's in, even on another board. |
+| <img src="images/study.jpg" alt="A study board on dotted paper: columns To learn, Getting it, Know it, with flip cards, a microscope photo, an exam-week checklist and an exam countdown"> | <img src="images/today.jpg" alt="A simple Today board: a short checklist, a photo of a coffee cup in morning light, a rent countdown and a note to drink water, on a linen backdrop"> |
+| **Study.** Flip cards move from *To learn* to *Know it*. The exam counts itself down. | **Just today.** A short list, a countdown and a calm photo. Takes a minute. |
 | <img src="images/trip.jpg" alt="A trip board for Lisbon on a sand backdrop: photos of a yellow tram, blue tiles, pastries and Sintra, a day plan, a packing list and a budget that adds itself up"> | <img src="images/mood.jpg" alt="A moodboard on a plaster wall backdrop: handmade ceramics, window light, a terracotta hallway, linen, dried flowers, a plant cut out into a sticker, and palette notes"> |
 | **Plan a trip.** Day plan, packing list, countdown. Write prices on a note and it adds them up. | **Moodboard.** Start from empty cork. Any backdrop, even your own photo, and any picture can become a sticker. |
 
 <p align="center">
   <img src="images/manifest.jpg" alt="A rich Corkwell board called My year: seven themes (Home, Travel, Body, Money, Craft, People, Mind), each a title with its own photos, most tied with coloured string to a centre note, plus a habit tracker, a countdown, a book quote and a Now reading card" width="100%">
 </p>
-<p align="center"><b>Your whole year.</b> Seven themes, dozens of pins, one glance. Start from the vision board starter.</p>
+<p align="center"><b>Your whole year.</b> Seven themes, dozens of pins, one glance. Start from the vision board starter.<br><sub>The two book cards come from Shelfwell, our bookshelf app, which isn't out yet.</sub></p>
+
+## Writing a book? Pin the cast. Tie every clue.
+
+<img src="images/novel.jpg" alt="A novel plot board on navy felt: three acts, character photos, the lighthouse, a brass key, scene notes and red string between the clues" width="100%">
+
+<p align="center">Acts, scenes and faces on one felt board. Pull a string from Mara to every scene she's in, even on another board. Start from the story starter.</p>
 
 ## Tie it all together. Literally.
 
 <p align="center">
   <img src="images/string.gif" alt="Pulling a string from a note's pin to a photo and to another note, tying them together" width="70%">
 </p>
-<p align="center"><sub>Pull a string from any pin. Hold it at the edge of the board and the next board slides in, so one idea can tie to another board.</sub></p>
+<p align="center"><sub>Pull a string from any pin to tie two ideas together: a trip, a lecture, a plot. You can even carry a string to another board: hold it at the edge and the next one slides in.</sub></p>
 
 ## Turn any photo into a sticker
 
 <p align="center">
   <img src="images/cutout.gif" alt="Right-click a photo of a plant, choose Cut out the subject, and it becomes a sticker with a white edge" width="70%">
 </p>
-<p align="center"><sub>Right-click a photo, choose <b>Cut out the subject</b>. It happens on your PC, nothing is uploaded.</sub></p>
+<p align="center"><sub>Right-click a photo, choose <b>Cut out the subject</b>. It all happens on your PC.</sub></p>
 
 ## Why a cork board, and why this one?
 
