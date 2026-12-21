@@ -8,7 +8,7 @@
   <a href="https://github.com/lloydreamr/corkwell-releases/releases/latest/download/Corkwell-Setup.exe"><img src="images/download.png" alt="Download Corkwell for Windows. Free, Windows 10 and 11, 64-bit" width="360"></a>
 </p>
 <p align="center"><sub>No admin rights · Opens on an example board to play with · About 140 MB · Windows only, for now<br>
-Corkwell is in testing and not code-signed yet, so Windows shows a blue box: click <b>More info</b>, then <b>Run anyway</b>. <a href="#install">Install steps</a></sub></p>
+Corkwell is in testing and not code-signed yet, so Windows shows a blue box: click <b>More info</b>, then <b>Run anyway</b>. <a href="#install">Install steps</a><br>On your phone? Send this link to your laptop.</sub></p>
 
 ## Start with one note. Go as deep as your mind does.
 
@@ -34,7 +34,7 @@ Writing a book instead? Same board: faces, scenes, and red string between the cl
 
 <img src="images/desktop.webp" alt="Mockup of a Windows desktop where the wallpaper is a whole Corkwell board full of photos and string. An essay window sits on top of it, and next to it a small Today board floats on top, with a checklist, a coffee photo and a Drink water note." width="100%">
 
-<p align="center"><sub>Mockup made from real Corkwell screens.</sub></p>
+<p align="center"><sub>Mockup made from real Corkwell screens. The small book cards come from Shelfwell, which isn't out yet.</sub></p>
 
 - **Wallpaper.** Your board sits behind your windows, like a real cork board on the wall. Press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>B</kbd> to reach it.
 - **On top.** Make the window small and choose On top: a little board floats over your essay.
@@ -62,19 +62,13 @@ When you first open Corkwell, a small card offers ready-made starters: study, st
 
 <p align="center">Acts, scenes and faces on one felt board. Pull a string from Mara to every scene she's in, even on another board. Start from the story starter.</p>
 
-## Tie it all together. Literally.
+## Two small tricks
 
 <p align="center">
-  <img src="images/string.gif" alt="Pulling a string from a note's pin to a photo and to another note, tying them together" width="70%">
+  <img src="images/string.gif" alt="Pulling a string from a note's pin to a photo and to another note, tying them together" width="49%">
+  <img src="images/cutout.gif" alt="Right-click a photo of a plant, choose Cut out the subject, and it becomes a sticker with a white edge" width="49%">
 </p>
-<p align="center"><sub>Pull a string from any pin to tie two ideas together: a trip, a lecture, a plot. You can even carry a string to another board: hold it at the edge and the next one slides in.</sub></p>
-
-## Turn any photo into a sticker
-
-<p align="center">
-  <img src="images/cutout.gif" alt="Right-click a photo of a plant, choose Cut out the subject, and it becomes a sticker with a white edge" width="70%">
-</p>
-<p align="center"><sub>Right-click a photo, choose <b>Cut out the subject</b>. It all happens on your PC.</sub></p>
+<p align="center"><sub>Pull a string from any pin to tie two ideas, even across boards &nbsp;·&nbsp; Right-click a photo, choose <b>Cut out the subject</b>, and it becomes a sticker, made on your PC</sub></p>
 
 ## Why a cork board, and why this one?
 
@@ -156,4 +150,4 @@ When you first open Corkwell, a small card offers ready-made starters: study, st
 
 Corkwell is new, and every tester shapes it. Found a bug or have an idea? [Open an issue](https://github.com/lloydreamr/corkwell-releases/issues) (needs a free GitHub account), or use **Send feedback** in Settings › About. Issues are public, so leave out personal details.
 
-<sub>Demo boards: every word is made up. Photos from [Unsplash](https://unsplash.com) by Aaron Burden, Aimee Giles, Alioune Thiam, Annie Spratt, Ash Hayes, Bernd Dittrich, Clay Banks, Donald Teel, Eric Miyagi, Earl Wilcox, Everyday basics, HamZa Nouasria, Henry Ren, Håkon Åreskjold, Jackson Blackhurst, Jordan Graff, Josephine Barham, Joshua Hibbert, Junseong Lee, Justin Morgan, Kelsey Brown, Magdalena Raczka, Maria Orlova, Milada Vigerova, Peter Amende, Ruth C, Saad Ahmad, Safwan Thottoli, Simi Iluyomade, Taylor Heery, Towfiqu Barbhuiya, Wesley Tingey and freestocks. This page holds the Corkwell downloads; the app's source code is private.</sub>
+<sub>The top picture is a poster made from Corkwell's own pieces, and the desktop picture is a mockup; every other board is a real screen. Demo boards: every word is made up. Photos from [Unsplash](https://unsplash.com) by Aaron Burden, Aimee Giles, Alioune Thiam, Annie Spratt, Ash Hayes, Bernd Dittrich, Clay Banks, Donald Teel, Eric Miyagi, Earl Wilcox, Everyday basics, HamZa Nouasria, Henry Ren, Håkon Åreskjold, Jackson Blackhurst, Jordan Graff, Josephine Barham, Joshua Hibbert, Junseong Lee, Justin Morgan, Kelsey Brown, Magdalena Raczka, Maria Orlova, Milada Vigerova, Peter Amende, Ruth C, Saad Ahmad, Safwan Thottoli, Simi Iluyomade, Taylor Heery, Towfiqu Barbhuiya, Wesley Tingey and freestocks. This page holds the Corkwell downloads; the app's source code is private.</sub>
