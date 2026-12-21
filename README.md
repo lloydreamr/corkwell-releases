@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/lloydreamr/corkwell-releases/releases/latest/download/Corkwell-Setup.exe"><img src="images/hero.webp" alt="Corkwell. Connect the dots. Literally. Pin your notes, photos and deadlines to a cozy cork board on your Windows desktop, then tie them together with string. On the cork: a microscope photo of leaf cells tied to a Bio exam note with 5 days to go, tied to a study checklist; a story character called Mara tied to a photo for Act II in Kyoto; a coffee photo. Free, no account, stays on your PC, Windows 10 and 11. Click to download." width="100%"></a>
+  <a href="https://github.com/lloydreamr/corkwell-releases/releases/latest/download/Corkwell-Setup.exe"><img src="images/hero.webp" alt="Corkwell. Connect the dots. Literally. Notes, photos and deadlines on one cork board on your Windows desktop, tied together with string. Below it, a real Corkwell board called Finals szn on a dim cozy room: a big LOCK IN. note, past paper scores, a BIO 201 final 18 days away, an essay countdown, flip cards, a library rain video, photos and red and blue string. Free, no account, stays on your PC, Windows 10 and 11. Click to download." width="100%"></a>
 </p>
 
 <h3 align="center">Your whole semester on one board you actually see.</h3>
@@ -13,9 +13,9 @@ Corkwell is in testing and not code-signed yet, so Windows shows a blue box: cli
 ## Start with one note. Go as deep as your mind does.
 
 <p align="center">
-  <img src="images/grow.webp" alt="Three boards one after another: a Today board with a short checklist and a coffee photo, then a Biology study board with flip cards and an exam countdown, then a huge My year board that zooms out to show seven themes full of photos, all tied with coloured string" width="100%">
+  <img src="images/grow.webp" alt="Three real boards one after another: a Today board with a short checklist and a coffee photo, then a Finals study board full of notes, photos and string, then a 2027 vision board that zooms out to show savings, habits, a Kyoto trip and a side income goal, all tied with coloured string" width="100%">
 </p>
-<p align="center"><sub>A Today list, then a subject, then your whole year. The two book cards come from Shelfwell, our bookshelf app, which isn't out yet.</sub></p>
+<p align="center"><sub>A Today list, then a subject, then your whole year.</sub></p>
 
 <p align="center">Lofi radio, a focus timer and over 250 stickers built in. Switch off what you don't use.</p>
 
@@ -32,9 +32,9 @@ Writing a book instead? Same board: faces, scenes, and red string between the cl
 
 ## It lives on your desktop, not in a tab
 
-<img src="images/desktop.webp" alt="Mockup of a Windows desktop where the wallpaper is a whole Corkwell board full of photos and string. An essay window sits on top of it, and next to it a small Today board floats on top, with a checklist, a coffee photo and a Drink water note." width="100%">
+<img src="images/desktop.webp" alt="Mockup of a Windows desktop where the wallpaper is a whole Corkwell vision board full of photos and string. An essay window sits on top of it, and next to it a small Today board floats on top, with a checklist, a coffee photo and a Drink water note." width="100%">
 
-<p align="center"><sub>Mockup made from real Corkwell screens. The small book cards come from Shelfwell, which isn't out yet.</sub></p>
+<p align="center"><sub>Mockup made from real Corkwell screens.</sub></p>
 
 - **Wallpaper.** Your board sits behind your windows, like a real cork board on the wall. Press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>B</kbd> to reach it.
 - **On top.** Make the window small and choose On top: a little board floats over your essay.
@@ -42,25 +42,20 @@ Writing a book instead? Same board: faces, scenes, and red string between the cl
 
 ## Pick your board
 
-When you first open Corkwell, a small card offers ready-made starters: study, story, trip, vision board and a to-do wall. Or start with empty cork.
+When you first open Corkwell, a small card offers ready-made starters: study, story, trip, vision board and a to-do wall. Or start with empty cork. Then make it yours. Every board below is a real Corkwell screen, filled the way people really use it.
 
 | | |
 |---|---|
-| <img src="images/study.jpg" alt="A study board on dotted paper: columns To learn, Getting it, Know it, with flip cards, a microscope photo, an exam-week checklist and an exam countdown"> | <img src="images/today.jpg" alt="A simple Today board: a short checklist, a photo of a coffee cup in morning light, a rent countdown and a note to drink water, on a linen backdrop"> |
-| **Study.** Flip cards move from *To learn* to *Know it*. The exam counts itself down. | **Just today.** A short list, a countdown and a calm photo. Takes a minute. |
-| <img src="images/trip.jpg" alt="A trip board for Lisbon on a sand backdrop: photos of a yellow tram, blue tiles, pastries and Sintra, a day plan, a packing list and a budget that adds itself up"> | <img src="images/mood.jpg" alt="A moodboard on a plaster wall backdrop: handmade ceramics, window light, a terracotta hallway, linen, dried flowers, a plant cut out into a sticker, and palette notes"> |
-| **Plan a trip.** Day plan, packing list, countdown. Write prices on a note and it adds them up. | **Moodboard.** Start from empty cork. Any backdrop, even your own photo, and any picture can become a sticker. |
-
-<p align="center">
-  <img src="images/manifest.jpg" alt="A rich Corkwell board called My year: seven themes (Home, Travel, Body, Money, Craft, People, Mind), each a title with its own photos, most tied with coloured string to a centre note, plus a habit tracker, a countdown, a book quote and a Now reading card" width="100%">
-</p>
-<p align="center"><b>Your whole year.</b> Seven themes, dozens of pins, one glance. Start from the vision board starter.<br><sub>The two book cards come from Shelfwell, our bookshelf app, which isn't out yet.</sub></p>
+| <img src="images/student.jpg" alt="A finals study board on a dim cozy room backdrop: a big LOCK IN. note, past paper scores by year, a BIO 201 final 18 days away, an essay countdown, a This week checklist, flip cards, a paused focus timer, a microscope photo and a library rain video, tied with red, blue and gold string"> | <img src="images/vision.jpg" alt="A 2027 vision board in front of a morning window: a SIDE INCOME goal, a savings sheet at 3,420 of 10,000 euros, a coin jar photo, a Kyoto trip countdown, a habit tracker, a half marathon countdown and To build and Stop doing lists, tied with gold and pink string"> |
+| **Finals week.** Past papers, the essay countdown, flip cards and a focus timer, all in one view. | **Next year.** The goal, the savings, the habits and the trip you're saving for, tied to why. |
+| <img src="images/trip.jpg" alt="A Lisbon trip board on a terracotta room backdrop: an e-ticket, photos of a yellow tram, blue tiles, pastries and Sintra, a flat booking, a fado ticket, a packing list, phrases to learn and a budget that adds itself up to 780 euros"> | <img src="images/mood.jpg" alt="A pottery studio moodboard on a plaster wall: photos of a pottery wheel, mugs, a jug and dried flowers, glaze test tiles, a mug sketch, colour swatches, glaze recipes, an orders list and a market stall countdown"> |
+| **Plan a trip.** Tickets, the flat, a packing list, a countdown. Write prices on a note and it adds them up. | **Moodboard.** Photos edge to edge, test tiles, swatches and orders. Any photo can be your backdrop. |
 
 ## Writing a book? Pin the cast. Tie every clue.
 
-<img src="images/novel.jpg" alt="A novel plot board on navy felt: three acts, character photos, the lighthouse, a brass key, scene notes and red string between the clues" width="100%">
+<img src="images/writer.jpg" alt="A mystery novel board called The Keeper of Gull Rock in front of a bookshelf: a big WHO LIES? note, character photos of Mara and Ellis, a lighthouse, a brass key, a timeline from 1987, chapter notes with due dates, a draft paragraph, a hand-drawn island map, a word count and a writing habit tracker, tied with red, blue and gold string" width="100%">
 
-<p align="center">Acts, scenes and faces on one felt board. Pull a string from Mara to every scene she's in, even on another board. Start from the story starter.</p>
+<p align="center">Chapters, clues and faces on one board. Pull a string from Mara to every scene she's in, even on another board. Start from the story starter.</p>
 
 ## Two small tricks
 
@@ -150,4 +145,4 @@ When you first open Corkwell, a small card offers ready-made starters: study, st
 
 Corkwell is new, and every tester shapes it. Found a bug or have an idea? [Open an issue](https://github.com/lloydreamr/corkwell-releases/issues) (needs a free GitHub account), or use **Send feedback** in Settings › About. Issues are public, so leave out personal details.
 
-<sub>The top picture is a poster made from Corkwell's own pieces, and the desktop picture is a mockup; every other board is a real screen. Demo boards: every word is made up. Photos from [Unsplash](https://unsplash.com) by Aaron Burden, Aimee Giles, Alioune Thiam, Annie Spratt, Ash Hayes, Bernd Dittrich, Clay Banks, Donald Teel, Eric Miyagi, Earl Wilcox, Everyday basics, HamZa Nouasria, Henry Ren, Håkon Åreskjold, Jackson Blackhurst, Jordan Graff, Josephine Barham, Joshua Hibbert, Junseong Lee, Justin Morgan, Kelsey Brown, Magdalena Raczka, Maria Orlova, Milada Vigerova, Peter Amende, Ruth C, Saad Ahmad, Safwan Thottoli, Simi Iluyomade, Taylor Heery, Towfiqu Barbhuiya, Wesley Tingey and freestocks. This page holds the Corkwell downloads; the app's source code is private.</sub>
+<sub>The top picture is a real Corkwell board with a headline added, and the desktop picture is a mockup; every other board is a real screen. Demo boards: every word is made up. Photos from [Unsplash](https://unsplash.com) by Aaron Burden, Aimee Giles, Alioune Thiam, Annie Spratt, Ash Hayes, Bernd Dittrich, Clay Banks, Donald Teel, Eric Miyagi, Earl Wilcox, Everyday basics, HamZa Nouasria, Henry Ren, Håkon Åreskjold, Jackson Blackhurst, Jordan Graff, Josephine Barham, Joshua Hibbert, Junseong Lee, Justin Morgan, Kelsey Brown, Magdalena Raczka, Maria Orlova, Milada Vigerova, Peter Amende, Reza Madani, Ruth C, Saad Ahmad, Safwan Thottoli, Simi Iluyomade, Taylor Heery, Towfiqu Barbhuiya, Wesley Tingey and freestocks. This page holds the Corkwell downloads; the app's source code is private.</sub>
